@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --target=es2020 --loader:.m4a=dataurl --outfile=game.js"
+  }
+}
